@@ -79,3 +79,13 @@ Opening `index.html` directly (double click) also works: models, textures and ci
 - **Libraries and fonts:** three.js r128 (MIT) · Archivo, Archivo Black, Press Start 2P, Cinzel, Cormorant Garamond, VT323, Barlow Condensed (SIL OFL)
 
 Inspired by the helicopter sims of the 90s. SimCity 2000 and SimCopter are trademarks of Maxis / Electronic Arts; this is a non-commercial fan study project with no affiliation. See [CREDITS.txt](CREDITS.txt) and [LICENSE](LICENSE).
+
+## License / Licença
+
+**All rights reserved** © 2026 Rodrigo Torquato Mazzoli — In Hoc Signo Ludimus.
+
+The code and original assets in this repository are available to read and to play online, but may **not** be copied, modified or redistributed without written permission. All games by the In Hoc Signo Ludimus studio are the exclusive property of Rodrigo Torquato Mazzoli, with no open-source license. Third-party components keep their own licenses, cited in [CREDITS.txt](CREDITS.txt) and in the [LICENSE](LICENSE) file (three.js, fonts, CC0 models and sounds, and Darkwolf's SimCity 2000 cities).
+
+**Todos os direitos reservados** © 2026 Rodrigo Torquato Mazzoli — In Hoc Signo Ludimus.
+
+O código e os recursos originais deste repositório estão disponíveis para consulta e para jogar online, mas **não** podem ser copiados, modificados ou redistribuídos sem autorização por escrito. Todos os jogos do estúdio In Hoc Signo Ludimus são de propriedade exclusiva de Rodrigo Torquato Mazzoli, sem licença de código aberto. Componentes de terceiros mantêm as próprias licenças, citadas em [CREDITS.txt](CREDITS.txt) e no arquivo [LICENSE](LICENSE) (three.js, fontes, modelos e sons CC0, e as cidades de SimCity 2000 do Darkwolf).
